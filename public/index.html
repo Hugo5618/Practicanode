@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Practica de evaluacion Socket</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.8.1/socket.io.js"></script>
+    </head>
+    <body>
+
+        <div id="panel-bienvenida">
+            <h2>Practica de evaluacion usando sockets de comunicacion - Hugo Eduardo.C.G</h2>
+            <input id="persona" type="text" placeholder="Ingresa tu nombre">
+            <button id="btnIngresar" onclick="iniciarChat()">ingresar al chat</button>
+        </div>
+
+         <div id ="appChat" style="display:none;">
+            <h2>Practica de evaluacion 1er parcial - Hugo Eduardo.C.G</h2>
+            <h2 class="nube box">Chat con socket</h2>
+            <div id="ventana-mensajes">
+                <div id="output"></div>
+                <div id="escribiendo-mensaje"></div>
+            </div>
+            <input id="usuario" type="text" placeholder="Tu nombre">
+            <input id="mensaje" type="text" placeholder="Ingresa tu mensaje">
+            <button id="btnEnviar">Enviar</button>
+         </div>
+        <script src="/chat.js"></script>
+    </body>
+</html>
